@@ -19,6 +19,7 @@ The topology includes:
 
 
 ![Topology Diagram](screenshots/01_Topology_Diagram.png)
+> Topology diagram showing router, switch, DHCP client PC, static server, and wireless access point/laptop.
 
 
 ## Addressing / Configuration Summary
