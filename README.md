@@ -17,14 +17,18 @@ The topology includes:
 - 1 Server (Static IPv4)
 - Wireless access point + laptop (present in topology)
 
-See screenshot: `screenshots/01_Topology_Diagram.png`
+
+![Topology Diagram](screenshots/01_Topology_Diagram.png)
+
 
 ## Addressing / Configuration Summary
 - LAN Network: `192.168.10.0/24`
 - Router (Default Gateway): `192.168.10.1`
 - DNS Server: `192.168.10.10`
 - PC (DHCP): `192.168.10.50`
-- Server (Static): `192.168.10.10`
+- Server (Static): `192.168.10.10` (also used as DNS server in this lab)
+
+
 
 ## Verification / Proof
 Screenshots are included showing:
